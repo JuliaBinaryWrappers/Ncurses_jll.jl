@@ -1,536 +1,536 @@
 [[Ncurses]]
 arch = "aarch64"
-git-tree-sha1 = "e71126756518fd608cea4ce9f087ad4c0e7b7a70"
+git-tree-sha1 = "999591b1dba06013adefd042253185ab45de0f6c"
 os = "macos"
 os_version = "20.0.0"
 
     [[Ncurses.download]]
-    sha256 = "e4dcb5d30e775b2cdb87d049fefb37a3203e35b3ed069c349468c9d2277e1ebf"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.aarch64-apple-darwin20.tar.gz"
+    sha256 = "eee97577ab8d12fbb36cf34a395ee4b1d665a6c2d5934759e2134a0b690bb1dc"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.aarch64-apple-darwin20.tar.gz"
 [[Ncurses]]
 arch = "aarch64"
-git-tree-sha1 = "cccacd1b9b0ea850c47570061b3d4f81a1d45189"
+git-tree-sha1 = "ccbc2a97b37d06d44be47740459f5241d352185e"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "fc47bc5668d9cb7815ad96ad5521aad94ebe11050a4a9b3e07a338d368503c21"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "472e8844e1b612daa2437ee7c68a994ddc9e409eeeb328a30172c4d97ae72b4c"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.aarch64-linux-gnu.tar.gz"
 [[Ncurses]]
 arch = "aarch64"
-git-tree-sha1 = "3eb4bf629f6f76fb5d43210a35a86d751c8c4c29"
+git-tree-sha1 = "8360e08feeafcc78ef7ba56e774ff77bc13e56c8"
 libc = "musl"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "85ca307359103faaaf91fe05512e05ca54302ceda90ec0e6ba0fd36b664738bb"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.aarch64-linux-musl.tar.gz"
+    sha256 = "38e51d8e37c0590804015688d6f2d599b47b4bd0376a74f0c67b5a76731a8dc0"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.aarch64-linux-musl.tar.gz"
 [[Ncurses]]
 arch = "aarch64"
-git-tree-sha1 = "413bbf1af2afa3668e7ffd037f0acf5b83ba1de2"
+git-tree-sha1 = "c107aea4efda6de18d6169b4de353f7de66c9ef2"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses.download]]
-    sha256 = "9acc8837358640d274bbfa5a7011c8cd66e6a471257739b7502e941e31601a28"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "f9f5e7be9d17bd7fce40272875c21f5b17cbe27b5d728aa05fa2e8b32cae4085"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.aarch64-unknown-freebsd14.1.tar.gz"
 [[Ncurses]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "df95f8e8753ba608d510ec041deb8af89c518a50"
+git-tree-sha1 = "6cd8f0528b2cc69858195c70edb372fa8ff059dc"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "bcc1ca920ae0ddff2539cb474cddad9f31039ccbebd2c0ce32a33a56adb6ab04"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "98a8616115358d9776bd69f4bcec721467901dfa2911f36d885121df4116cf72"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.armv6l-linux-gnueabihf.tar.gz"
 [[Ncurses]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "b4c55213b1200b3df500139c3c115c97ecd29347"
+git-tree-sha1 = "47996da385968fccdeae7c1e5a45614c36631077"
 libc = "musl"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "7760e701c4c8be10c0807f908fc568cf6af71b841351af9ecfa83f5e87ed16a0"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "1c734051bdfa4bc62a1b690549f3d82a002ad923d05259281d3fcf5058039ab2"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.armv6l-linux-musleabihf.tar.gz"
 [[Ncurses]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "15c40bbdac72d836e3393f7e46e6067a7c67ecf7"
+git-tree-sha1 = "1d6f34a0699a471ca66c45df89961b00877781c9"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "6e8201a7231e0bfcc7bff86a0b6162594271d49484ac204b6227f6fba7416eda"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "694ab9617f2d0f04b1c066dedd2e054779a84503e74d7f2b8d573b66f73cff4d"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.armv7l-linux-gnueabihf.tar.gz"
 [[Ncurses]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "7e1e2e9953a276b4c105c5a95a700774cec0dd6b"
+git-tree-sha1 = "5151148a1858beccb06c2bbcc03fba9c1be2dd9a"
 libc = "musl"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "93435bd3345bac52f88accf8af87e627e22b1cf9cef4441eb8eb58f9555c4c65"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "75cc6a8cbdfc8446be6f8aa1efd923dc416c4cddfb92c9292129d09ccf7309ad"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.armv7l-linux-musleabihf.tar.gz"
 [[Ncurses]]
 arch = "i686"
-git-tree-sha1 = "ff539cbf8cb7758208868575e1826223deef25ed"
+git-tree-sha1 = "e3b6d666afc40dfcbbfbdaec557337fe633d0d2e"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "cee6b027f0dca0221ed92917530ea54ccd66741f3a7b4128f301a9bebbd0bc24"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.i686-linux-gnu.tar.gz"
+    sha256 = "3a2cfb2994b36adcebecd99d3313a8adc52ccb9ffd8400b26002593986e4cbe2"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.i686-linux-gnu.tar.gz"
 [[Ncurses]]
 arch = "i686"
-git-tree-sha1 = "66b03a049654d24215100ddfd0942453f45163e8"
+git-tree-sha1 = "8679cd83e0a0ca0beaa6129cafab5575b55b40ce"
 libc = "musl"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "88909518223a01a6e40cadfdebd137853e8a009a8b0b6549adfc4261dbf19abc"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.i686-linux-musl.tar.gz"
+    sha256 = "6e059b259a514761b24fd0d1c9dda0478ab29948351f172e9e58b3bfe76943f5"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.i686-linux-musl.tar.gz"
 [[Ncurses]]
 arch = "i686"
-git-tree-sha1 = "20e7f9fc094e5d53e3f995f901a2b0576f648eec"
+git-tree-sha1 = "6bd1953af0f41110758d6f859d62746379c069b6"
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses.download]]
-    sha256 = "4b51623db5d1ff89b05c5ac97bba811bc1611de5b4395c19bd714708fcc56f29"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.i686-w64-mingw32.tar.gz"
+    sha256 = "0d91d10ffd7fadd4843b0287c5a452edfe78cee5a897a1f6e8febe33b7e6adb2"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.i686-w64-mingw32.tar.gz"
 [[Ncurses]]
 arch = "powerpc64le"
-git-tree-sha1 = "a616955b0351b7c6028421f186b1d6909ce7512f"
+git-tree-sha1 = "328e1b172f4e9faa688827ae703c1deaa7fe5620"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "0f6576e5c01d87c105af683e07dab8b63b32bcb6b2332eb2b00646747d5f2ac5"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "cc56f63822101174680a6c75efeb0231865abfac57dc9ed9889d88b0a80449ab"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.powerpc64le-linux-gnu.tar.gz"
 [[Ncurses]]
 arch = "riscv64"
-git-tree-sha1 = "079232f8e4dfa2803a495f096efbb297b0e4d556"
+git-tree-sha1 = "a6d317ca14ae94013d620d747a793a6d8de4b5eb"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "d74687f4bf3a5be788ec4f90aa5b58770e917aa7ac7365c3a5a9c729672af509"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "aff1e4ffe323c433769c68fdb8006fecc4ca14e9b40dc039b657165ec978cdf3"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.riscv64-linux-gnu.tar.gz"
 [[Ncurses]]
 arch = "x86_64"
-git-tree-sha1 = "98bb3b1e1045b8660b3ee6db41e34bc2a138e029"
+git-tree-sha1 = "16c64b5a9cd8fd50e24808236e003d032d0b57e4"
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[Ncurses.download]]
-    sha256 = "deeaeab4516bc8da34c00aa6d292b49c84e23538ed92e36cd071408b3a06330f"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.x86_64-apple-darwin20.tar.gz"
+    sha256 = "f56ca9272371080d9ca763fe5b52cab502984f68c7a986f3d0a70d2fa8f7386d"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.x86_64-apple-darwin14.tar.gz"
 [[Ncurses]]
 arch = "x86_64"
-git-tree-sha1 = "c8d50ddaae5dbee06ab1f7d4bc854a924d13e1e2"
+git-tree-sha1 = "1b07297bcaa7a640d5fa5265966cc47a7824f2f4"
 libc = "glibc"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "b5cca1ba527c98a413fe28d3cf1703dbb74cd5a3edeaf3d3f8abf64478b8756d"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "0cc51b00d10f9fc331a2bd417a351f86ca6c9c6f0ffd46be1c7199d103dafe87"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.x86_64-linux-gnu.tar.gz"
 [[Ncurses]]
 arch = "x86_64"
-git-tree-sha1 = "f8b25173c9493f6819f4dce358a22096bf5f0e51"
+git-tree-sha1 = "d78fe99c50f774ef9cb5aa0f3c8522ff49acfaa3"
 libc = "musl"
 os = "linux"
 
     [[Ncurses.download]]
-    sha256 = "2024599de84b23ce4a4781059fe15fff8b00c53a64bd0a90f055f078e016be58"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.x86_64-linux-musl.tar.gz"
+    sha256 = "a816a12393088506cf8d362fc530d6cba8c3f1bbb9afcaf843951660f3ffdd0b"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.x86_64-linux-musl.tar.gz"
 [[Ncurses]]
 arch = "x86_64"
-git-tree-sha1 = "2444e56cae3ccea29283d3a6e05bfd5451d79214"
+git-tree-sha1 = "1a668cc711faff7458fabf2ca9b9fc2cacbd645d"
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses.download]]
-    sha256 = "03aef7a3e6d40764f11f1239992c808a4f9a3b61f555961f07f4e4a0c06d2b72"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "c3c98b7d66a9744cf38166eea6217394b6d2d7996e1a2fb8046bfcd08eb52125"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.x86_64-unknown-freebsd14.1.tar.gz"
 [[Ncurses]]
 arch = "x86_64"
-git-tree-sha1 = "e276ddb05b836423cb65be4e6968dfec52fd84ad"
+git-tree-sha1 = "c5dcfa80e54aec2b047157d9063a12a0e96449c5"
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses.download]]
-    sha256 = "ce5398d3f53ab919466b8dca7c0ddbc9d9989015850b25e49089d52cc81fa595"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses.v6.6.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "ca9b116d21f35729e5797c2eda9c8dbf1b9697f0e8784c5f00bc6b90782f7a0d"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses.v6.6.3.x86_64-w64-mingw32.tar.gz"
 
 [[Ncurses-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "d605868a77576007d20d68e19a4c801b1bc3cd81"
+git-tree-sha1 = "94c96852689f35de3856ad179ecf91525e20bb1f"
 lazy = true
 os = "macos"
 os_version = "20.0.0"
 
     [[Ncurses-build_log.download]]
-    sha256 = "0880f9ee249f17de00a891f4ac7d4c8c8ff3c84d02937e82400c9149910654d7"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.aarch64-apple-darwin20.tar.gz"
+    sha256 = "6ca36aec3f914cb6a9bacb5a1388ed7445b6599c021d6ea44fa66fc76b57efc6"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.aarch64-apple-darwin20.tar.gz"
 [[Ncurses-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "db3c330009d5eb39e9eb86822a3cea0d6843fb1c"
+git-tree-sha1 = "c17828286def20c4773e6a02ff41c846fccd8eab"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "42362b0f9f9d6dd82a3167c0495dda9570b2532a318d71fa1a47daffc877024f"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "8c8eaae50aa91b455b7ba0ad03304ea2a3c4417ecbe2808de3e0ef956adba744"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.aarch64-linux-gnu.tar.gz"
 [[Ncurses-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "ca510f2d3871f6c68678fa09dfadcd877344e597"
+git-tree-sha1 = "51df01507883c044f6350b9b16efbd9c5f44fcbb"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "f3317d1e4a6f4f66755ef01a8b689e2b2b5c8aa4df7b719fd2c291ea55b69eb1"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.aarch64-linux-musl.tar.gz"
+    sha256 = "6391289ca5c77675124fd5707561787a260567f8a6e3139174c1c19cb01d2687"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.aarch64-linux-musl.tar.gz"
 [[Ncurses-build_log]]
 arch = "aarch64"
-git-tree-sha1 = "2094fd77d60721aab6095324db43f85f2bf248a9"
+git-tree-sha1 = "09ed48fe3f0efb84d61afe4d7555fcc2339eef0e"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses-build_log.download]]
-    sha256 = "901b1865430fd60b38117da935fba93dd3228a3c19ef5c97cb9e928e7dcd9a5b"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "d8d25a76c93e280594a4620ff04642e23e9db075b413e724247ea68f220546eb"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.aarch64-unknown-freebsd14.1.tar.gz"
 [[Ncurses-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1b5a9fbfa1821791235b0c1ce8dab71d7fb48353"
+git-tree-sha1 = "61b36d674d19f4f540499a5696bc00c2432323ec"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "548d78b82770fb5a5b9425f39c47a09454fd32d69fc18d36ee4e307049754351"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "55f98029fa4e7496043b2b09d461b884bedb08088e8ef00457b13b631bbb7291"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.armv6l-linux-gnueabihf.tar.gz"
 [[Ncurses-build_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "ef19a27dfec6e68a17ea31db8fff2960e5bfff91"
+git-tree-sha1 = "ed71fd5866eb441b9dbdbc80b8f79c2d48fc79f3"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "7e6aff7a0d8f5832becab7ed4718b40f904baa672cfe03d2a74e90c430d95b82"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "8ba8abf2dd80e1af89c12ae96b4f1dfa3c80ed73016104f56f6f874909e1cc98"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.armv6l-linux-musleabihf.tar.gz"
 [[Ncurses-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "998c8715e061fb2d35abfbf2dc13278f5b945d3e"
+git-tree-sha1 = "45d3f960f8cc0bb0c98c91dccc9970a466ca0524"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "6896a022c0a701b13920b17139d17dc659103d77937d2369329465157ba1ef0e"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "5bdec52fb84ec127a2c56d8733d77b3ab189cfb325a15e5455d633bf02db3640"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.armv7l-linux-gnueabihf.tar.gz"
 [[Ncurses-build_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "95a02e9346a4340449938eb7eaa74a1a791a04fe"
+git-tree-sha1 = "ea59dcd9c687ec5c7de2177305aaba5e46525b82"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "ff6b96a554cca2710723ff553623bfc30a67d7151d7aa109da9cad844f4448ce"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "1adaeb482645666c725f3c278ab79422a57f8beacb4f20fcf67ac1c792497287"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.armv7l-linux-musleabihf.tar.gz"
 [[Ncurses-build_log]]
 arch = "i686"
-git-tree-sha1 = "9659b1daa23f11f8e6a8b93a80371a0980de4807"
+git-tree-sha1 = "ba801324c320d72945a5cb37f8bdff0bb3983c64"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "d315d6c74238e39bfd783b80a956be22338246456c9153021ae75b6eb858bc23"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.i686-linux-gnu.tar.gz"
+    sha256 = "359287771e5951edbfc9d2be19ce4dfd4caf0813250fc7c57f61df6374a84f35"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.i686-linux-gnu.tar.gz"
 [[Ncurses-build_log]]
 arch = "i686"
-git-tree-sha1 = "71bde770105617d697654601e8d2725dda986f58"
+git-tree-sha1 = "a3c146f809a4fe544bc4df2232714bcf337b1396"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "cc3d56ddf4f79b6137354a609d189df23aa04800fd0e52d502b870585f19c7c3"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.i686-linux-musl.tar.gz"
+    sha256 = "3888764d6dfbf043347efff249a8d807fd5335e4b666e5fe6c017339438f855c"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.i686-linux-musl.tar.gz"
 [[Ncurses-build_log]]
 arch = "i686"
-git-tree-sha1 = "b6b344b9567a4daf14d6ad44f8be2ccaa88ffde6"
+git-tree-sha1 = "ec4bcf76d21eca409fadec1ba29d2c06b4ab926d"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses-build_log.download]]
-    sha256 = "58f6666b5a0b6bdf38d9c8f82c6d743fdbe4562dda20a67fc5cffb6c53c3ecd3"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.i686-w64-mingw32.tar.gz"
+    sha256 = "530d65df2c76fa4780252cb64af5b173373be0f73ffd6c2545a794854b1215a4"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.i686-w64-mingw32.tar.gz"
 [[Ncurses-build_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "28712230121a15879d3a146c96ba5fdc49a60600"
+git-tree-sha1 = "1549b36833f107167f2df51c6248ad2dc1b5b929"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "6157f1a6b7f4e351979940601a921eda0fe6d26b0d79d41d47c484b61f55df37"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "5d125a6320361b49d471166b0051f6f652d816420c6fa12a3a7fa14ef3d98727"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.powerpc64le-linux-gnu.tar.gz"
 [[Ncurses-build_log]]
 arch = "riscv64"
-git-tree-sha1 = "fc1347792c381a0fa69ec7d0881587dab228a162"
+git-tree-sha1 = "616d41271882ab845959c2ca3624704cad4b4d29"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "a3c6ca13f223dad94d1225fce56097027dbeb251ecf47ace4d229f68908b2cc9"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "bbe1c3db5524ef17312914e4aaf7aaa12abf1ded164bc7af960168e2a27036fd"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.riscv64-linux-gnu.tar.gz"
 [[Ncurses-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "765e2fd6836a5d8dd517964033598aafe65acac3"
+git-tree-sha1 = "1da92c72145b08a7d7e79ad41aa24e4d94a1cd51"
 lazy = true
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[Ncurses-build_log.download]]
-    sha256 = "9941371800b03f5ebabff1d0f87f31a2b0632537c383bf274c456a9a2e190ecc"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.x86_64-apple-darwin20.tar.gz"
+    sha256 = "d53aa25e51e044dfd280a739136f8664247c3c1b23ebb77d810172601cb2dc7b"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.x86_64-apple-darwin14.tar.gz"
 [[Ncurses-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "7dc255b7b20142a8ac69aaa603f15c689a47a18c"
+git-tree-sha1 = "0a8996c9363ec83845431667a635a1f2bd888dfb"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "1808fad42449361d510e11cea9f1f79e63df184b49467dfe406e5656491db933"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "43cccc6fe57641c1a1aaba9466d3a007f34f6ff16a136e86232bf2a6c1d375ed"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.x86_64-linux-gnu.tar.gz"
 [[Ncurses-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "14fcfbe0f5e57b194748eaf5be2b2af2cd7cb281"
+git-tree-sha1 = "3513f4e434838248363bbf9574a60ff1fa02fe71"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-build_log.download]]
-    sha256 = "6069f4a09672a921a7aaf3a454c2e19878398bfe62a445d332df43d2c5f586db"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.x86_64-linux-musl.tar.gz"
+    sha256 = "9260512375421338cb76ebc6a5770e7260d5c54bbb381ec340f7106b765ebf3c"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.x86_64-linux-musl.tar.gz"
 [[Ncurses-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "4701e1cd1f815d8c8c9a4ab35b4237a02b1b219a"
+git-tree-sha1 = "249a8bb1d4d2c168f463ca84a0b85bf73c48f5a9"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses-build_log.download]]
-    sha256 = "86b673578be26cc78203ac9aac0033675845836b7cd12d5ef31436196219a78f"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "708a250edc6697c941a242418e082905602f33001b89d5e8d0d81f43416cb903"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.x86_64-unknown-freebsd14.1.tar.gz"
 [[Ncurses-build_log]]
 arch = "x86_64"
-git-tree-sha1 = "001527b35558d2c9709b27627a1b9faccd19ed59"
+git-tree-sha1 = "38d2fb65f1415d362f253b828be08b0fa99df0fd"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses-build_log.download]]
-    sha256 = "74086d991875cbce105623909223480b5e7dfc812f6e1a206efc49f3fdb13c68"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-build_log.v6.6.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "824f8c52ae676b4dde709c2297aa6b8c4b47362d3636d646d83e1e11b9c9a0ef"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-build_log.v6.6.3.x86_64-w64-mingw32.tar.gz"
 
 [[Ncurses-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "2bd6b8ef80217cda23af0bc0bd710ce3e4cac7dd"
+git-tree-sha1 = "be219948781d546b2822fa9445c915e4f294f658"
 lazy = true
 os = "macos"
 os_version = "20.0.0"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "d2bc151f034c0ce5e09bbee4846224e21eb020440f49a8eb86653d3e91861c17"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.aarch64-apple-darwin20.tar.gz"
+    sha256 = "1a319f8b67a42f123f38df58c44ed66d917d91a93e99223ea0e42e8da8326cdf"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.aarch64-apple-darwin20.tar.gz"
 [[Ncurses-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "b8f17538eb74bcb9deac9cbaeee847640926a7ed"
+git-tree-sha1 = "7f2c1c36f966d7a410ad8d7629b7e37d92916b8e"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "4bfd0865f6c3e472a36763de2968ed2fcfad32131870a1847afe3f4e2222dcc9"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.aarch64-linux-gnu.tar.gz"
+    sha256 = "c11b5e4eda5f4515a6417248a2c33b2957db4f1ddc343f2203cb1b0540b4779b"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.aarch64-linux-gnu.tar.gz"
 [[Ncurses-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "5ab19edcf1f69de51e1215204ffce3d9fec31fc9"
+git-tree-sha1 = "d90826ade1a5cfd4c0283e3c09b0dd4c5627b129"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "5c88d1ba314bd6d071755d10c35dd1c00f61218a804adfc7e3086cf20dff87a1"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.aarch64-linux-musl.tar.gz"
+    sha256 = "8186e804f05f25063c874df25cc241071f91c3d5498f99ef142c63f64b174e91"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.aarch64-linux-musl.tar.gz"
 [[Ncurses-extract_log]]
 arch = "aarch64"
-git-tree-sha1 = "25dfd2cfe35a37cabda8c05a2903e94354dc69fe"
+git-tree-sha1 = "f2c5a32b29b406967a8b0e1bbb6693c650a123d8"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "be038c4a8ecb524ce5afb0ab929e7ef21a8ba50b0c337904593726254397f318"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.aarch64-unknown-freebsd14.1.tar.gz"
+    sha256 = "4977b30d25e41c86a94565f98e172dcca7833c62ab6a1ef1d631576966868c01"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.aarch64-unknown-freebsd14.1.tar.gz"
 [[Ncurses-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "f0584f54f4bdd2adf08cbbc6caa013213cfafa96"
+git-tree-sha1 = "6e4518c26cb3f66b5b4ed3c0ad052c7d17eabf7c"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "e87b3f929f0c6de08b16fc60910324821e6bfca584f48438490326dc128bd6a5"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "6a797dbdc552000b9bdffbb95eba31b470f916b85aa106e509368dfc4affe41e"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.armv6l-linux-gnueabihf.tar.gz"
 [[Ncurses-extract_log]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1a7bb905cbcda0b1bf30cfdae0935258ff9859e6"
+git-tree-sha1 = "16e600c6a2d1c5d2805f9111e9ed8379d5b13075"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "b99713a8b06da9664e48fc4c2dd9a4dd367da4e8d500c59149bee70e6724eea8"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "74e08c3f6f7b7daddecbcf9485dd2b6723b9cc4ecd219d409f88d02837a8c42e"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.armv6l-linux-musleabihf.tar.gz"
 [[Ncurses-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "95a3af591665c43fa6edbe020d30922a938ef204"
+git-tree-sha1 = "74ec73bebe2d73fb58f693d1ffab58548f26ac93"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "63537640a6d9ae5de6478265148db23eac2fee0df8795b3a0ab2205a1edadf86"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "843698d681b58cf0a50ac978173b99921b7330fe21a8ec5ef80294fbeab6a846"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.armv7l-linux-gnueabihf.tar.gz"
 [[Ncurses-extract_log]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "63c76e197ac12304f9ef192bba04f27b6943ac6e"
+git-tree-sha1 = "f5a03b654e08ff2abff519e06e2bd750383e794a"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "1b359020ba4cba265891e83e1ac4157549e8abcef3388fba62af3e123cd0dff3"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "896bca62ad62f75c0782597e19db2a9843f464e5df4ee402d991fc3050bc8a73"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.armv7l-linux-musleabihf.tar.gz"
 [[Ncurses-extract_log]]
 arch = "i686"
-git-tree-sha1 = "8e5ed24b431a935189a0450d5add257847a6d0be"
+git-tree-sha1 = "0cb65cc5bb6c22a7887d4b0b6b28b26538d1630f"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "6c03643e6b5006cbc62822814f9c7ccb56058f21575825c5d367e3b304b574fa"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.i686-linux-gnu.tar.gz"
+    sha256 = "cbad805020568744eafff412766bd46cc1643bd85f6f8718ccbfdcc4b3effa95"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.i686-linux-gnu.tar.gz"
 [[Ncurses-extract_log]]
 arch = "i686"
-git-tree-sha1 = "ea1aac06a34f768ac7269b8d9e12f0016b1d27fc"
+git-tree-sha1 = "c30c49ae1d3ccb01345a25815dce997272ef03eb"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "9b9e7686d705ca3d378b327cb2755c437d770f5365b515b5afde880222dd7c2f"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.i686-linux-musl.tar.gz"
+    sha256 = "f87a549b580edba806f962f1614565d25a2bbe2f753fcb26022a078eef5aad69"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.i686-linux-musl.tar.gz"
 [[Ncurses-extract_log]]
 arch = "i686"
-git-tree-sha1 = "472aa1311b7a2c17ff34ad6098674129f6b001b3"
+git-tree-sha1 = "2d44eb1400945691da2d7aae525f2cc5e6f82ab2"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "af40d8f3bf8a63ce1311d6291af46a24978ef034c6a71675c854e92206d7fc4c"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.i686-w64-mingw32.tar.gz"
+    sha256 = "79e818779ad9831a19522011626c0f9b8d6adc997a25af37cc465a8f2be1f103"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.i686-w64-mingw32.tar.gz"
 [[Ncurses-extract_log]]
 arch = "powerpc64le"
-git-tree-sha1 = "925e3733b03f853196b633347ca8d486232e03e3"
+git-tree-sha1 = "3ff3fc333483cc78effa41c72faf17311d516285"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "7094c0a2a6f7eead13657cca2640cc7e83416fd887aa2ff2932009827cf81bb7"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "beff387634880ff6ff974376569f894d60a3afc5acd278044dfbc62f6e473616"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.powerpc64le-linux-gnu.tar.gz"
 [[Ncurses-extract_log]]
 arch = "riscv64"
-git-tree-sha1 = "6a38fa8692a5e974a1419668acf57129ac41f5df"
+git-tree-sha1 = "71b708ae771877389f97e8f4732b8d5a1058f59d"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "16c28ae8edb6721b71e3543919f4e4d127b5ba39fb5411d5966d5c0fedb8b139"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.riscv64-linux-gnu.tar.gz"
+    sha256 = "763339a5b623156a119eb70e5093c3dc73a42954930b9ff756046e438fd1de6c"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.riscv64-linux-gnu.tar.gz"
 [[Ncurses-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "4f5c558dfc923a45cf18d5ec19246d417d724f39"
+git-tree-sha1 = "fe9dee437f51a8806e60781a634d609426e62990"
 lazy = true
 os = "macos"
-os_version = "20.0.0"
+os_version = "14.0.0"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "5559dace0059c2654d5da5494b7f78443547f2b3e81a7b802e1c662af09eaf13"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.x86_64-apple-darwin20.tar.gz"
+    sha256 = "bccc9cc6d6b8a2e44c2e50fbd9f545bebe8baac54f8bca99578c7cc40948b625"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.x86_64-apple-darwin14.tar.gz"
 [[Ncurses-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "7ca8791672d02081a745394cab81c76dfcc73721"
+git-tree-sha1 = "9869a4fa12067c7153e388b5f508adddde353c62"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "5650af99ca4c091b36553c59a70b79a30aa3cd4c28dbf05b5c9bca143639d665"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.x86_64-linux-gnu.tar.gz"
+    sha256 = "35892d7476c75d5cdd55ef9a8d9a0ab501acda0353f3932f697c417d64b824ab"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.x86_64-linux-gnu.tar.gz"
 [[Ncurses-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "346357057837480b665ed78d98cbf578b2628674"
+git-tree-sha1 = "bc60565294a5ed2996daa58b42c379691aa6e7fd"
 lazy = true
 libc = "musl"
 os = "linux"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "b77f1940ccdb81873ca61cf6aca9d23db9fc32444c282a6706f6fc607948da9d"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.x86_64-linux-musl.tar.gz"
+    sha256 = "0865ab8070602fc5f4d4a6d1a0ca66a56163c8c685662321ba4bfea5d07ff8e9"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.x86_64-linux-musl.tar.gz"
 [[Ncurses-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "868958860a93ededac51b38f87f3ef7d5ae360a4"
+git-tree-sha1 = "c7525cb47e70f378dab15f18851a827963340f2c"
 lazy = true
 os = "freebsd"
 os_version = "14.1.0"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "fb136464e4fcd8c8732bafc7c1b2bb64482daa6e9322f4f54301d9d87925c42e"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.x86_64-unknown-freebsd14.1.tar.gz"
+    sha256 = "4b97a337bda25c4d173a4957c4b04a430ebb5f58372990937535d4980ee497b1"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.x86_64-unknown-freebsd14.1.tar.gz"
 [[Ncurses-extract_log]]
 arch = "x86_64"
-git-tree-sha1 = "1224a080e51772335fdad695c26e4f70bfab8be1"
+git-tree-sha1 = "bc8f5617f351a8dd584750f88b39113c56474e6d"
 lazy = true
 libc = "msvcrt"
 os = "windows"
 
     [[Ncurses-extract_log.download]]
-    sha256 = "e534ef292d75c2d120c2c07edde49b36945adee02659b277486ad372f15bc1b2"
-    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.2/Ncurses-extract_log.v6.6.2.x86_64-w64-mingw32.tar.gz"
+    sha256 = "0237bd2a2680b92e3bee48981c4084a639a100c7ecbbf9a37d0417673d39141f"
+    url = "https://github.com/JuliaBinaryWrappers/Ncurses_jll.jl/releases/download/Ncurses-v6.6.3/Ncurses-extract_log.v6.6.3.x86_64-w64-mingw32.tar.gz"
